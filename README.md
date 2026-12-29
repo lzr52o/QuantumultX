@@ -104,11 +104,33 @@ QuantumultX 是 Quantumult X 的配置与脚本合集：`configs/` 里是现成�
 </div>
 
 
-## 🙏 致谢
+## 🙏 致谢与协议（署名）
 
-本库收录的脚本与模块均来自以下原作者，感谢他们的辛苦付出：
+本库收录的脚本与模块均来自以下原作者，感谢他们的辛苦付出，版权归原作者所有：
 
-[chxm1023](https://github.com/chxm1023)、[ddgksf2013（墨鱼）](https://github.com/ddgksf2013)、[NobyDa](https://github.com/NobyDa)、[yichahucha](https://github.com/yichahucha)、[ddm1023](https://github.com/ddm1023)、[彭于晏](https://github.com/fenyaprilia)、[WeiGiegie](https://github.com/WeiGiegie)、[bin64](https://github.com/bin64)、[凉心（52Lxcloud）](https://github.com/52Lxcloud)、[Alex0510](https://github.com/Alex0510)、[Choler](https://github.com/Choler)、[chavyleung](https://github.com/chavyleung)、Liquor030、YG、[leey668](https://github.com/leey668)、[wf021325](https://github.com/wf021325)、[zmqcherish](https://github.com/zmqcherish)
+| 头像 | 作者 | 上游 | 协议 |
+|---|---|---|---|
+| <img src="https://github.com/chxm1023.png?size=64" width="32" height="32" alt="chxm1023"> | [chxm1023](https://github.com/chxm1023) | [chxm1023/Script_X](https://github.com/chxm1023/Script_X) | 无协议 |
+| <img src="https://github.com/ddgksf2013.png?size=64" width="32" height="32" alt="ddgksf2013"> | [ddgksf2013（墨鱼）](https://github.com/ddgksf2013) | [ddgksf2013/Rewrite](https://github.com/ddgksf2013/Rewrite) | 无协议，保留所有权利 |
+| <img src="https://github.com/NobyDa.png?size=64" width="32" height="32" alt="NobyDa"> | [NobyDa](https://github.com/NobyDa) | [NobyDa/Script](https://github.com/NobyDa/Script) | GPL-3.0 |
+| <img src="https://github.com/yichahucha.png?size=64" width="32" height="32" alt="yichahucha"> | [yichahucha](https://github.com/yichahucha) | [yichahucha/surge](https://github.com/yichahucha/surge) | GPL-3.0 |
+| <img src="https://github.com/ddm1023.png?size=64" width="32" height="32" alt="ddm1023"> | [ddm1023](https://github.com/ddm1023) | — | 未核实 |
+| <img src="https://github.com/fenyaprilia.png?size=64" width="32" height="32" alt="fenyaprilia"> | [彭于晏](https://github.com/fenyaprilia) | — | 未核实 |
+| <img src="https://github.com/WeiGiegie.png?size=64" width="32" height="32" alt="WeiGiegie"> | [WeiGiegie](https://github.com/WeiGiegie) | — | 未核实 |
+| — | bin64 | 历史账号已不存在 | 未核实 |
+| <img src="https://github.com/52Lxcloud.png?size=64" width="32" height="32" alt="52Lxcloud"> | [凉心（52Lxcloud）](https://github.com/52Lxcloud) | [52Lxcloud/ScriptKit](https://github.com/52Lxcloud/ScriptKit) | MIT |
+| <img src="https://github.com/Alex0510.png?size=64" width="32" height="32" alt="Alex0510"> | [Alex0510](https://github.com/Alex0510) | — | 未核实 |
+| <img src="https://github.com/Choler.png?size=64" width="32" height="32" alt="Choler"> | [Choler](https://github.com/Choler) | [Choler/Surge](https://github.com/Choler/Surge) | 无协议 |
+| <img src="https://github.com/chavyleung.png?size=64" width="32" height="32" alt="chavyleung"> | [chavyleung](https://github.com/chavyleung) | [chavyleung/scripts](https://github.com/chavyleung/scripts) | GPL-3.0 |
+| — | Liquor030 | 未核实到 GitHub 账号 | 未核实 |
+| — | YG | 未核实到 GitHub 账号 | 未核实 |
+| <img src="https://github.com/leey668.png?size=64" width="32" height="32" alt="leey668"> | [leey668](https://github.com/leey668) | — | 未核实 |
+| <img src="https://github.com/wf021325.png?size=64" width="32" height="32" alt="wf021325"> | [wf021325](https://github.com/wf021325) | — | 未核实 |
+| <img src="https://github.com/zmqcherish.png?size=64" width="32" height="32" alt="zmqcherish"> | [zmqcherish](https://github.com/zmqcherish) | [zmqcherish/proxy-script](https://github.com/zmqcherish/proxy-script) | 无协议 |
+
+- **GPL 强制继承**：NobyDa、yichahucha、chavyleung 的内容为 GPL-3.0，按其原协议开源，协议全文见 [LICENSE-GPL-3.0](./LICENSE-GPL-3.0)，转载分发须保留署名并以相同协议发布。
+- MIT 部分（52Lxcloud）保留原版权与协议声明即可转载。
+- 无公开协议及未核实出处者（bin64、Liquor030、YG 等）权利归原作者，本库仅供个人订阅使用，出处核实后补全署名。
 
 ## ⚠️ 免责声明
 

@@ -104,11 +104,33 @@ Bu depo yalnızca kişisel öğrenme ve abonelik kullanımı içindir. **Yeniden
 </div>
 
 
-## 🙏 Teşekkürler
+## 🙏 Teşekkürler ve Lisanslar (Atıf)
 
-Bu depodaki tüm komut dosyaları ve modüller aşağıdaki orijinal yazarlara aittir. Emekleriniz için teşekkürler：
+Bu depoda yer alan tüm komut dosyaları ve modüller aşağıdaki orijinal yazarlardan gelmektedir. Emekleri için teşekkür ederiz; telif hakkı orijinal yazarlara aittir:
 
-[chxm1023](https://github.com/chxm1023)、[ddgksf2013（墨鱼）](https://github.com/ddgksf2013)、[NobyDa](https://github.com/NobyDa)、[yichahucha](https://github.com/yichahucha)、[ddm1023](https://github.com/ddm1023)、[彭于晏](https://github.com/fenyaprilia)、[WeiGiegie](https://github.com/WeiGiegie)、[bin64](https://github.com/bin64)、[凉心（52Lxcloud）](https://github.com/52Lxcloud)、[Alex0510](https://github.com/Alex0510)、[Choler](https://github.com/Choler)、[chavyleung](https://github.com/chavyleung)、Liquor030、YG、[leey668](https://github.com/leey668)、[wf021325](https://github.com/wf021325)、[zmqcherish](https://github.com/zmqcherish)
+| Avatar | Yazar | Kaynak (Upstream) | Lisans |
+|---|---|---|---|
+| <img src="https://github.com/chxm1023.png?size=64" width="32" height="32" alt="chxm1023"> | [chxm1023](https://github.com/chxm1023) | [chxm1023/Script_X](https://github.com/chxm1023/Script_X) | Lisans yok |
+| <img src="https://github.com/ddgksf2013.png?size=64" width="32" height="32" alt="ddgksf2013"> | [ddgksf2013（墨鱼）](https://github.com/ddgksf2013) | [ddgksf2013/Rewrite](https://github.com/ddgksf2013/Rewrite) | Lisans yok; tüm hakları saklıdır |
+| <img src="https://github.com/NobyDa.png?size=64" width="32" height="32" alt="NobyDa"> | [NobyDa](https://github.com/NobyDa) | [NobyDa/Script](https://github.com/NobyDa/Script) | GPL-3.0 |
+| <img src="https://github.com/yichahucha.png?size=64" width="32" height="32" alt="yichahucha"> | [yichahucha](https://github.com/yichahucha) | [yichahucha/surge](https://github.com/yichahucha/surge) | GPL-3.0 |
+| <img src="https://github.com/ddm1023.png?size=64" width="32" height="32" alt="ddm1023"> | [ddm1023](https://github.com/ddm1023) | — | Doğrulanmadı |
+| <img src="https://github.com/fenyaprilia.png?size=64" width="32" height="32" alt="fenyaprilia"> | [彭于晏](https://github.com/fenyaprilia) | — | Doğrulanmadı |
+| <img src="https://github.com/WeiGiegie.png?size=64" width="32" height="32" alt="WeiGiegie"> | [WeiGiegie](https://github.com/WeiGiegie) | — | Doğrulanmadı |
+| — | bin64 | Geçmiş hesap artık mevcut değil | Doğrulanmadı |
+| <img src="https://github.com/52Lxcloud.png?size=64" width="32" height="32" alt="52Lxcloud"> | [凉心（52Lxcloud）](https://github.com/52Lxcloud) | [52Lxcloud/ScriptKit](https://github.com/52Lxcloud/ScriptKit) | MIT |
+| <img src="https://github.com/Alex0510.png?size=64" width="32" height="32" alt="Alex0510"> | [Alex0510](https://github.com/Alex0510) | — | Doğrulanmadı |
+| <img src="https://github.com/Choler.png?size=64" width="32" height="32" alt="Choler"> | [Choler](https://github.com/Choler) | [Choler/Surge](https://github.com/Choler/Surge) | Lisans yok |
+| <img src="https://github.com/chavyleung.png?size=64" width="32" height="32" alt="chavyleung"> | [chavyleung](https://github.com/chavyleung) | [chavyleung/scripts](https://github.com/chavyleung/scripts) | GPL-3.0 |
+| — | Liquor030 | GitHub hesabı doğrulanamadı | Doğrulanmadı |
+| — | YG | GitHub hesabı doğrulanamadı | Doğrulanmadı |
+| <img src="https://github.com/leey668.png?size=64" width="32" height="32" alt="leey668"> | [leey668](https://github.com/leey668) | — | Doğrulanmadı |
+| <img src="https://github.com/wf021325.png?size=64" width="32" height="32" alt="wf021325"> | [wf021325](https://github.com/wf021325) | — | Doğrulanmadı |
+| <img src="https://github.com/zmqcherish.png?size=64" width="32" height="32" alt="zmqcherish"> | [zmqcherish](https://github.com/zmqcherish) | [zmqcherish/proxy-script](https://github.com/zmqcherish/proxy-script) | Lisans yok |
+
+- **Zorunlu GPL devralması**: NobyDa, yichahucha ve chavyleung içeriği GPL-3.0’dır ve orijinal lisansı kapsamında açık kaynak olarak sunulmaktadır. Lisansın tam metni için [LICENSE-GPL-3.0](./LICENSE-GPL-3.0) dosyasına bakın. Yeniden yayınlarken veya dağıtırken atfı korumalı ve aynı lisansla yayınlamalısınız.
+- MIT bölümü (52Lxcloud), orijinal telif hakkı ve lisans bildirimleri korunduğu sürece yeniden yayınlanabilir.
+- Herkese açık lisansı olmayanlar ve kaynakları doğrulanmamış olanlar (bin64, Liquor030, YG vb.) için haklar orijinal yazarlara aittir. Bu depo yalnızca kişisel abonelik kullanımı içindir ve kaynaklar doğrulandıktan sonra atıf tamamlanacaktır.
 
 ## ⚠️ Sorumluluk Reddi
 

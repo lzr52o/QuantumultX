@@ -104,11 +104,33 @@ Safari で設定リンクを開き、共有メニューから「Quantumult X で
 </div>
 
 
-## 🙏 謝辞
+## 🙏 謝辞とライセンス（クレジット）
 
-本リポジトリに収録されているスクリプトとモジュールは、以下の原作者によるものです。ご尽力に感謝します：
+本リポジトリに収録されているスクリプトとモジュールは、すべて以下の原作者によるものです。ご尽力に感謝します。著作権は原作者に帰属します：
 
-[chxm1023](https://github.com/chxm1023)、[ddgksf2013（墨鱼）](https://github.com/ddgksf2013)、[NobyDa](https://github.com/NobyDa)、[yichahucha](https://github.com/yichahucha)、[ddm1023](https://github.com/ddm1023)、[彭于晏](https://github.com/fenyaprilia)、[WeiGiegie](https://github.com/WeiGiegie)、[bin64](https://github.com/bin64)、[凉心（52Lxcloud）](https://github.com/52Lxcloud)、[Alex0510](https://github.com/Alex0510)、[Choler](https://github.com/Choler)、[chavyleung](https://github.com/chavyleung)、Liquor030、YG、[leey668](https://github.com/leey668)、[wf021325](https://github.com/wf021325)、[zmqcherish](https://github.com/zmqcherish)
+| アバター | 作者 | 上流 | ライセンス |
+|---|---|---|---|
+| <img src="https://github.com/chxm1023.png?size=64" width="32" height="32" alt="chxm1023"> | [chxm1023](https://github.com/chxm1023) | [chxm1023/Script_X](https://github.com/chxm1023/Script_X) | ライセンスなし |
+| <img src="https://github.com/ddgksf2013.png?size=64" width="32" height="32" alt="ddgksf2013"> | [ddgksf2013（墨鱼）](https://github.com/ddgksf2013) | [ddgksf2013/Rewrite](https://github.com/ddgksf2013/Rewrite) | ライセンスなし、全ての権利を留保 |
+| <img src="https://github.com/NobyDa.png?size=64" width="32" height="32" alt="NobyDa"> | [NobyDa](https://github.com/NobyDa) | [NobyDa/Script](https://github.com/NobyDa/Script) | GPL-3.0 |
+| <img src="https://github.com/yichahucha.png?size=64" width="32" height="32" alt="yichahucha"> | [yichahucha](https://github.com/yichahucha) | [yichahucha/surge](https://github.com/yichahucha/surge) | GPL-3.0 |
+| <img src="https://github.com/ddm1023.png?size=64" width="32" height="32" alt="ddm1023"> | [ddm1023](https://github.com/ddm1023) | — | 未確認 |
+| <img src="https://github.com/fenyaprilia.png?size=64" width="32" height="32" alt="fenyaprilia"> | [彭于晏](https://github.com/fenyaprilia) | — | 未確認 |
+| <img src="https://github.com/WeiGiegie.png?size=64" width="32" height="32" alt="WeiGiegie"> | [WeiGiegie](https://github.com/WeiGiegie) | — | 未確認 |
+| — | bin64 | 過去のアカウントは現在存在しません | 未確認 |
+| <img src="https://github.com/52Lxcloud.png?size=64" width="32" height="32" alt="52Lxcloud"> | [凉心（52Lxcloud）](https://github.com/52Lxcloud) | [52Lxcloud/ScriptKit](https://github.com/52Lxcloud/ScriptKit) | MIT |
+| <img src="https://github.com/Alex0510.png?size=64" width="32" height="32" alt="Alex0510"> | [Alex0510](https://github.com/Alex0510) | — | 未確認 |
+| <img src="https://github.com/Choler.png?size=64" width="32" height="32" alt="Choler"> | [Choler](https://github.com/Choler) | [Choler/Surge](https://github.com/Choler/Surge) | ライセンスなし |
+| <img src="https://github.com/chavyleung.png?size=64" width="32" height="32" alt="chavyleung"> | [chavyleung](https://github.com/chavyleung) | [chavyleung/scripts](https://github.com/chavyleung/scripts) | GPL-3.0 |
+| — | Liquor030 | GitHub アカウント未確認 | 未確認 |
+| — | YG | GitHub アカウント未確認 | 未確認 |
+| <img src="https://github.com/leey668.png?size=64" width="32" height="32" alt="leey668"> | [leey668](https://github.com/leey668) | — | 未確認 |
+| <img src="https://github.com/wf021325.png?size=64" width="32" height="32" alt="wf021325"> | [wf021325](https://github.com/wf021325) | — | 未確認 |
+| <img src="https://github.com/zmqcherish.png?size=64" width="32" height="32" alt="zmqcherish"> | [zmqcherish](https://github.com/zmqcherish) | [zmqcherish/proxy-script](https://github.com/zmqcherish/proxy-script) | ライセンスなし |
+
+- **GPL の強制継承**：NobyDa、yichahucha、chavyleung の内容は GPL-3.0 で、元のライセンスに基づいてオープンソース化されています。ライセンス全文は [LICENSE-GPL-3.0](./LICENSE-GPL-3.0) を参照してください。転載・配布する場合は、クレジットを保持し、同じライセンスで公開する必要があります。
+- MIT の部分（52Lxcloud）は、元の著作権表示とライセンス表示を保持すれば転載できます。
+- 公開ライセンスのない方や出典が未確認の方（bin64、Liquor030、YG など）の権利は原作者に帰属します。本リポジトリは個人の購読利用のみを目的とし、出典を確認した後にクレジットを補完します。
 
 ## ⚠️ 免責事項
 

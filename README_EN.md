@@ -104,11 +104,33 @@ This repository is for personal learning and subscription use only. **Reposting,
 </div>
 
 
-## 🙏 Acknowledgements
+## 🙏 Acknowledgements & Licenses (Attribution)
 
-All scripts and modules in this repo are from the following original authors. Thank you for your hard work:
+All scripts and modules included in this repository come from the following original authors. Thank you for their hard work; copyright belongs to the original authors:
 
-[chxm1023](https://github.com/chxm1023)、[ddgksf2013（墨鱼）](https://github.com/ddgksf2013)、[NobyDa](https://github.com/NobyDa)、[yichahucha](https://github.com/yichahucha)、[ddm1023](https://github.com/ddm1023)、[彭于晏](https://github.com/fenyaprilia)、[WeiGiegie](https://github.com/WeiGiegie)、[bin64](https://github.com/bin64)、[凉心（52Lxcloud）](https://github.com/52Lxcloud)、[Alex0510](https://github.com/Alex0510)、[Choler](https://github.com/Choler)、[chavyleung](https://github.com/chavyleung)、Liquor030、YG、[leey668](https://github.com/leey668)、[wf021325](https://github.com/wf021325)、[zmqcherish](https://github.com/zmqcherish)
+| Avatar | Author | Upstream | License |
+|---|---|---|---|
+| <img src="https://github.com/chxm1023.png?size=64" width="32" height="32" alt="chxm1023"> | [chxm1023](https://github.com/chxm1023) | [chxm1023/Script_X](https://github.com/chxm1023/Script_X) | No license |
+| <img src="https://github.com/ddgksf2013.png?size=64" width="32" height="32" alt="ddgksf2013"> | [ddgksf2013（墨鱼）](https://github.com/ddgksf2013) | [ddgksf2013/Rewrite](https://github.com/ddgksf2013/Rewrite) | No license; all rights reserved |
+| <img src="https://github.com/NobyDa.png?size=64" width="32" height="32" alt="NobyDa"> | [NobyDa](https://github.com/NobyDa) | [NobyDa/Script](https://github.com/NobyDa/Script) | GPL-3.0 |
+| <img src="https://github.com/yichahucha.png?size=64" width="32" height="32" alt="yichahucha"> | [yichahucha](https://github.com/yichahucha) | [yichahucha/surge](https://github.com/yichahucha/surge) | GPL-3.0 |
+| <img src="https://github.com/ddm1023.png?size=64" width="32" height="32" alt="ddm1023"> | [ddm1023](https://github.com/ddm1023) | — | Unverified |
+| <img src="https://github.com/fenyaprilia.png?size=64" width="32" height="32" alt="fenyaprilia"> | [彭于晏](https://github.com/fenyaprilia) | — | Unverified |
+| <img src="https://github.com/WeiGiegie.png?size=64" width="32" height="32" alt="WeiGiegie"> | [WeiGiegie](https://github.com/WeiGiegie) | — | Unverified |
+| — | bin64 | Historical account no longer exists | Unverified |
+| <img src="https://github.com/52Lxcloud.png?size=64" width="32" height="32" alt="52Lxcloud"> | [凉心（52Lxcloud）](https://github.com/52Lxcloud) | [52Lxcloud/ScriptKit](https://github.com/52Lxcloud/ScriptKit) | MIT |
+| <img src="https://github.com/Alex0510.png?size=64" width="32" height="32" alt="Alex0510"> | [Alex0510](https://github.com/Alex0510) | — | Unverified |
+| <img src="https://github.com/Choler.png?size=64" width="32" height="32" alt="Choler"> | [Choler](https://github.com/Choler) | [Choler/Surge](https://github.com/Choler/Surge) | No license |
+| <img src="https://github.com/chavyleung.png?size=64" width="32" height="32" alt="chavyleung"> | [chavyleung](https://github.com/chavyleung) | [chavyleung/scripts](https://github.com/chavyleung/scripts) | GPL-3.0 |
+| — | Liquor030 | GitHub account not verified | Unverified |
+| — | YG | GitHub account not verified | Unverified |
+| <img src="https://github.com/leey668.png?size=64" width="32" height="32" alt="leey668"> | [leey668](https://github.com/leey668) | — | Unverified |
+| <img src="https://github.com/wf021325.png?size=64" width="32" height="32" alt="wf021325"> | [wf021325](https://github.com/wf021325) | — | Unverified |
+| <img src="https://github.com/zmqcherish.png?size=64" width="32" height="32" alt="zmqcherish"> | [zmqcherish](https://github.com/zmqcherish) | [zmqcherish/proxy-script](https://github.com/zmqcherish/proxy-script) | No license |
+
+- **Mandatory GPL inheritance**: The content from NobyDa, yichahucha, and chavyleung is GPL-3.0 and is open-sourced under its original license. See [LICENSE-GPL-3.0](./LICENSE-GPL-3.0) for the full license text. When reposting or distributing it, you must retain the attribution and release it under the same license.
+- The MIT part (52Lxcloud) may be reposted as long as the original copyright and license notices are retained.
+- For those without a public license and those whose sources have not been verified (bin64, Liquor030, YG, etc.), the rights belong to the original authors. This repository is for personal subscription use only, and attribution will be completed once the sources are verified.
 
 ## ⚠️ Disclaimer
 

@@ -104,11 +104,33 @@ Safari에서 설정 링크를 열고 공유 메뉴에서 「Quantumult X에서 �
 </div>
 
 
-## 🙏 감사
+## 🙏 감사와 라이선스 (출처 표기)
 
-이 저장소에 수록된 스크립트와 모듈은 다음 원작자들의 것입니다. 수고에 감사드립니다：
+이 저장소에 수록된 스크립트와 모듈은 모두 다음 원작자들의 것입니다. 수고에 감사드리며, 저작권은 원작자에게 있습니다:
 
-[chxm1023](https://github.com/chxm1023)、[ddgksf2013（墨鱼）](https://github.com/ddgksf2013)、[NobyDa](https://github.com/NobyDa)、[yichahucha](https://github.com/yichahucha)、[ddm1023](https://github.com/ddm1023)、[彭于晏](https://github.com/fenyaprilia)、[WeiGiegie](https://github.com/WeiGiegie)、[bin64](https://github.com/bin64)、[凉心（52Lxcloud）](https://github.com/52Lxcloud)、[Alex0510](https://github.com/Alex0510)、[Choler](https://github.com/Choler)、[chavyleung](https://github.com/chavyleung)、Liquor030、YG、[leey668](https://github.com/leey668)、[wf021325](https://github.com/wf021325)、[zmqcherish](https://github.com/zmqcherish)
+| 아바타 | 저자 | 업스트림 | 라이선스 |
+|---|---|---|---|
+| <img src="https://github.com/chxm1023.png?size=64" width="32" height="32" alt="chxm1023"> | [chxm1023](https://github.com/chxm1023) | [chxm1023/Script_X](https://github.com/chxm1023/Script_X) | 라이선스 없음 |
+| <img src="https://github.com/ddgksf2013.png?size=64" width="32" height="32" alt="ddgksf2013"> | [ddgksf2013（墨鱼）](https://github.com/ddgksf2013) | [ddgksf2013/Rewrite](https://github.com/ddgksf2013/Rewrite) | 라이선스 없음, 모든 권리 보유 |
+| <img src="https://github.com/NobyDa.png?size=64" width="32" height="32" alt="NobyDa"> | [NobyDa](https://github.com/NobyDa) | [NobyDa/Script](https://github.com/NobyDa/Script) | GPL-3.0 |
+| <img src="https://github.com/yichahucha.png?size=64" width="32" height="32" alt="yichahucha"> | [yichahucha](https://github.com/yichahucha) | [yichahucha/surge](https://github.com/yichahucha/surge) | GPL-3.0 |
+| <img src="https://github.com/ddm1023.png?size=64" width="32" height="32" alt="ddm1023"> | [ddm1023](https://github.com/ddm1023) | — | 확인되지 않음 |
+| <img src="https://github.com/fenyaprilia.png?size=64" width="32" height="32" alt="fenyaprilia"> | [彭于晏](https://github.com/fenyaprilia) | — | 확인되지 않음 |
+| <img src="https://github.com/WeiGiegie.png?size=64" width="32" height="32" alt="WeiGiegie"> | [WeiGiegie](https://github.com/WeiGiegie) | — | 확인되지 않음 |
+| — | bin64 | 과거 계정이 더 이상 존재하지 않음 | 확인되지 않음 |
+| <img src="https://github.com/52Lxcloud.png?size=64" width="32" height="32" alt="52Lxcloud"> | [凉心（52Lxcloud）](https://github.com/52Lxcloud) | [52Lxcloud/ScriptKit](https://github.com/52Lxcloud/ScriptKit) | MIT |
+| <img src="https://github.com/Alex0510.png?size=64" width="32" height="32" alt="Alex0510"> | [Alex0510](https://github.com/Alex0510) | — | 확인되지 않음 |
+| <img src="https://github.com/Choler.png?size=64" width="32" height="32" alt="Choler"> | [Choler](https://github.com/Choler) | [Choler/Surge](https://github.com/Choler/Surge) | 라이선스 없음 |
+| <img src="https://github.com/chavyleung.png?size=64" width="32" height="32" alt="chavyleung"> | [chavyleung](https://github.com/chavyleung) | [chavyleung/scripts](https://github.com/chavyleung/scripts) | GPL-3.0 |
+| — | Liquor030 | GitHub 계정 확인되지 않음 | 확인되지 않음 |
+| — | YG | GitHub 계정 확인되지 않음 | 확인되지 않음 |
+| <img src="https://github.com/leey668.png?size=64" width="32" height="32" alt="leey668"> | [leey668](https://github.com/leey668) | — | 확인되지 않음 |
+| <img src="https://github.com/wf021325.png?size=64" width="32" height="32" alt="wf021325"> | [wf021325](https://github.com/wf021325) | — | 확인되지 않음 |
+| <img src="https://github.com/zmqcherish.png?size=64" width="32" height="32" alt="zmqcherish"> | [zmqcherish](https://github.com/zmqcherish) | [zmqcherish/proxy-script](https://github.com/zmqcherish/proxy-script) | 라이선스 없음 |
+
+- **GPL 강제 승계**: NobyDa, yichahucha, chavyleung의 콘텐츠는 GPL-3.0이며 원래 라이선스에 따라 오픈소스로 공개됩니다. 라이선스 전문은 [LICENSE-GPL-3.0](./LICENSE-GPL-3.0)을 참조하세요. 전재하거나 배포할 때는 출처 표기를 유지하고 동일한 라이선스로 공개해야 합니다.
+- MIT 부분(52Lxcloud)은 원래 저작권 및 라이선스 고지를 유지하면 전재할 수 있습니다.
+- 공개 라이선스가 없거나 출처가 확인되지 않은 경우(bin64, Liquor030, YG 등) 권리는 원작자에게 있습니다. 이 저장소는 개인 구독 용도로만 사용되며, 출처가 확인된 후 출처 표기를 완성하겠습니다.
 
 ## ⚠️ 면책 조항
 
